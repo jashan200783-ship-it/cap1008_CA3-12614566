@@ -1,0 +1,13 @@
+
+ int* runningSum(int* nums, int numsSize, int* returnSize) {
+    int* prefixSums = malloc(numsSize * sizeof(int));
+    int total = 0;
+
+    for (int index = 0; index < numsSize; index++) {
+        total += nums[index];
+        prefixSums[index] = total;
+    }
+
+    *returnSize = numsSize;
+    return prefixSums;   
+}
