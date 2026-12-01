@@ -1,0 +1,8 @@
+
+   void reverseString(char* str, int length) {
+    for (int i = 0; i < length / 2; i++) {
+        char holder = str[i];
+        str[i] = str[length - 1 - i];
+        str[length - 1 - i] = holder;
+    } 
+}
