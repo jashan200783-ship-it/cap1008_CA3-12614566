@@ -1,0 +1,11 @@
+int numIdenticalPairs(int* nums, int numsSize) {
+    int seen[101] = {0};
+    int total = 0;
+
+    for (int k = 0; k < numsSize; k++) {
+        total += seen[nums[k]];
+        seen[nums[k]]++;
+    }
+
+    return total;
+}
