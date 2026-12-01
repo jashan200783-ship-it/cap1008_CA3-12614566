@@ -1,0 +1,12 @@
+
+    int* getConcatenation(int* nums, int numsSize, int* returnSize) {
+    int newSize = numsSize * 2;
+    int* doubled = malloc(newSize * sizeof(int));
+
+    for (int pos = 0; pos < newSize; pos++) {
+        doubled[pos] = nums[pos % numsSize];
+    }
+
+    *returnSize = newSize;
+    return doubled;
+}
